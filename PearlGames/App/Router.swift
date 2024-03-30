@@ -14,8 +14,6 @@ protocol Router {
     func navigateToGamesCategoryController(_ category: GameCategory, _ from: UIViewController)
     func navigateToGameDetailsController(_ gameId: Int, _ from: UIViewController)
     func navigateToWebViewController(_ url: String, _ from: UIViewController)
-    
-    func dismiss(_ from: UIViewController)
 }
 
 final class RouterImpl: Router {
@@ -46,9 +44,5 @@ final class RouterImpl: Router {
         let vc = di.screenFactory.createWebViewController(url)
         
         from.navigationController?.pushViewController(vc, animated: true)
-    }
-    
-    func dismiss(_ from: UIViewController) {
-        from.dismiss(animated: true, completion: nil)
     }
 }

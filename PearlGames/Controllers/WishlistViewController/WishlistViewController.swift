@@ -37,12 +37,12 @@ final class WishlistViewController: UIViewController {
         
         setup()
         
-        wishlistView.searchController.onSearchGames = { text in
-            self.filterWishlistGames(text)
+        wishlistView.searchController.onSearchGames = { [weak self] text in
+            self?.filterWishlistGames(text)
         }
         
-        wishlistView.onWishlistGameTapped = { gameId in
-            self.presentGameDetailsController(gameId)
+        wishlistView.onWishlistGameTapped = { [weak self] gameId in
+            self?.presentGameDetailsController(gameId)
         }
     }
     

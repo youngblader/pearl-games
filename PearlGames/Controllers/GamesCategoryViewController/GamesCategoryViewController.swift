@@ -26,8 +26,8 @@ final class GamesCategoryViewController: UIViewController {
         setup()
         fetchCategoryGames()
         
-        gamesCategoryView.gamesCategoryCollectionView.onGameCellTapped = { id in
-            self.presentGameDetailsController(id)
+        gamesCategoryView.gamesCategoryCollectionView.onGameCellTapped = { [weak self] id in
+            self?.presentGameDetailsController(id)
         }
     }
     

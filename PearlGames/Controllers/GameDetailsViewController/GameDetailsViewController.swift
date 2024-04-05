@@ -39,12 +39,12 @@ final class GameDetailsViewController: UIViewController {
         fetchGameById(gameId)
         checkGameInWishlist(gameId)
         
-        gameDetailsView.onWebsiteUrlTapped = { url in
-            self.presentWebViewController(url)
+        gameDetailsView.onWebsiteUrlTapped = { [weak self] url in
+            self?.presentWebViewController(url)
         }
         
-        gameDetailsView.onSaveGameTapped = { game in
-            self.saveGameInWishlist(game)
+        gameDetailsView.onSaveGameTapped = { [weak self] game in
+            self?.saveGameInWishlist(game)
         }
     }
     

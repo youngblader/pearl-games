@@ -10,7 +10,7 @@ import SnapKit
 
 final class WebViewController: UIViewController {
     private let webviewProvider: WebViewProvider
-    
+
     private var gameUrl: String
     
     // LoadView
@@ -18,11 +18,11 @@ final class WebViewController: UIViewController {
         return self.view as! WebView
     }
     
-    override func loadView() {
-        self.view = WebView(frame: UIScreen.main.bounds)
-    }
+        override func loadView() {
+            self.view = WebView(frame: UIScreen.main.bounds)
+        }
     
-    override func viewDidLoad() {
+        override func viewDidLoad() {
         super.viewDidLoad()
         
         loadUrl(gameUrl)

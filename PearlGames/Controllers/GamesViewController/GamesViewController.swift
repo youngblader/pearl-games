@@ -25,12 +25,12 @@ final class GamesViewController: UIViewController {
         setup()
         fetchGames()
         
-        gamesView.gamePreviewTableView.onGamePreviewCellTapped = { id in
-            self.presentGameDetailsController(id)
+        gamesView.gamePreviewTableView.onGamePreviewCellTapped = { [weak self] id in
+            self?.presentGameDetailsController(id)
         }
         
-        gamesView.gamePreviewTableView.onGameCategoryTapped = { category in
-            self.presentGamesCategoryController(category)
+        gamesView.gamePreviewTableView.onGameCategoryTapped = { [weak self] category in
+            self?.presentGamesCategoryController(category)
         }
     }
     

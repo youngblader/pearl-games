@@ -38,12 +38,12 @@ final class SearchGamesViewController: UIViewController {
         setup()
         fetchPreviewSearchGames()
         
-        searchGameView.searchController.onSearchGames = { text in
-            self.fetchSearchGames(text)
+        searchGameView.searchController.onSearchGames = { [weak self] text in
+            self?.fetchSearchGames(text)
         }
         
-        searchGameView.searchGamesTableView.onGameCellTapped = { id in
-            self.presentGameDetailsController(id)
+        searchGameView.searchGamesTableView.onGameCellTapped = { [weak self] id in
+            self?.presentGameDetailsController(id)
         }
     }
     

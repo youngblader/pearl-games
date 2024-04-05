@@ -34,8 +34,8 @@ final class SettingsViewController: UIViewController {
         setup()
         settingsView.update()
         
-        settingsView.onSettingsCellTapped = { type in
-            self.presentSettingsOptionController(type)
+        settingsView.onSettingsCellTapped = { [weak self] type in
+            self?.presentSettingsOptionController(type)
         }
     }
     

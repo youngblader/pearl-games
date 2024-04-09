@@ -22,7 +22,7 @@ final class GameDetailsTableHeaderView: UIView {
         image.clipsToBounds = true
         image.contentMode = .scaleAspectFill
         
-        image.layer.cornerRadius = 20
+        image.layer.cornerRadius = 25
         
         image.layer.maskedCorners = [.layerMaxXMaxYCorner, .layerMinXMaxYCorner, .layerMinXMinYCorner]
 
